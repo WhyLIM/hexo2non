@@ -1,0 +1,28 @@
+# Prefer setting the token outside the file:
+#   $env:NOTION_API_KEY="ntn_xxx"
+#
+# If you really want to keep it in YAML, uncomment this line:
+# notion_secret: "ntn_xxx"
+
+# You can reuse the Notion database URL copied from the browser.
+# The script auto-detects whether this id is a current data source or a legacy database.
+target_url: "https://www.notion.so/your-workspace/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx?v=..."
+
+# Hexo default is "_posts".
+hexo_post_path: "_posts"
+
+# Old hexo2notionnext used the misspelled key "sulg_format"; this script also accepts it.
+slug_format: ":year-:day-:month-:name"
+
+# Optional: customize Notion property names if your database is not the NotionNext default.
+# Each value may be one name or a list of fallback names.
+property_mappings:
+  title: ["Name", "Title", "title"]
+  type: ["Type", "type"]
+  status: ["Status", "status"]
+  summary: ["Summary", "summary", "Excerpt", "Description"]
+  slug: ["Slug", "slug"]
+  category: ["Category", "category"]
+  tags: ["Tags", "tags"]
+  date: ["Date", "date", "Published"]
+  cover: ["Cover", "cover"]

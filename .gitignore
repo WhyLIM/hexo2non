@@ -1,0 +1,33 @@
+# Secrets and local config
+config.yaml
+.env
+.env.*
+
+# Hexo content copied locally for import
+_posts/
+source/
+public/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
