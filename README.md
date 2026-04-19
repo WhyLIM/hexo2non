@@ -18,15 +18,33 @@ It does not use Notion private APIs, browser cookies, or `notion-py`.
 
 ## Installation
 
+Recommended: create a local virtual environment named `.venv` inside the cloned repository, then install dependencies into it.
+
 ```powershell
 git clone git@github.com:WhyLIM/hexo2non.git
 cd hexo2non
+
+# This command creates the local .venv folder.
 python -m venv .venv
+
+# Activate the virtual environment in PowerShell.
 .\.venv\Scripts\Activate.ps1
+
 pip install -r requirements.txt
 ```
 
-You can also run it without a virtual environment if the dependencies are already installed.
+If PowerShell blocks activation scripts, run this once in the same terminal and activate again:
+
+```powershell
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+.\.venv\Scripts\Activate.ps1
+```
+
+Alternatively, install the dependencies into your current Python environment without creating `.venv`:
+
+```powershell
+pip install -r requirements.txt
+```
 
 ## Create a Notion integration
 
